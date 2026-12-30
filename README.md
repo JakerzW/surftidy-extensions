@@ -41,6 +41,9 @@
 - **[Browser Tab & URL List Cleaner](https://surftidy.hellosurftidy.workers.dev/tools/tab-cleaner)** — Paste OneTab exports or messy link lists to remove duplicates, strip `utm_*`/`fbclid`/`gclid`/`si` tracking parameters, group by domain, and export Markdown.
 - **[HTML Table & Spreadsheet Converter](https://surftidy.hellosurftidy.workers.dev/tools/table-to-csv)** — Convert HTML `<table>` markup, copied spreadsheet rows, TSV, or Markdown tables to clean CSV, TSV, Markdown, or JSON locally.
 - **[Google SERP & Meta Tag Preview Checker](https://surftidy.hellosurftidy.workers.dev/tools/meta-tag-preview)** — Check title & meta description pixel limits and copy clean HTML + OpenGraph tags.
+- **[Distraction-Free YouTube Player](https://surftidy.hellosurftidy.workers.dev/tools/youtube-clean-player)** — Watch any YouTube video or lecture with zero Shorts, zero comments, and zero sidebar recommendations.
+- **[Clean Article Reader & HTML to Markdown](https://surftidy.hellosurftidy.workers.dev/tools/article-to-markdown)** — Strip messy article HTML into Light/Sepia/Dark reading mode, estimate reading time, and download Markdown.
+- **[Canned Reply & Snippet Template Builder](https://surftidy.hellosurftidy.workers.dev/tools/snippet-builder)** — Build reusable templates with `{date}`, `{time}`, `{day}`, and custom `{variable}` placeholders locally.
 
 ---
 
