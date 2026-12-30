@@ -44,7 +44,7 @@
 
 ---
 
-## Full 6-Extension Suite (Chrome, Edge & Firefox)
+## Full 6-Extension Suite (Chrome & Firefox)
 
 - **SurfTidy Spaces** — Private Tab & Workspace Manager ([Compare vs Workona & OneTab](https://surftidy.hellosurftidy.workers.dev/workona-alternative))
 - **SurfTidy Focus** — Site Blocker, Focus Timer & Social Feed Cleaner ([Compare vs Unhook & StayFocusd](https://surftidy.hellosurftidy.workers.dev/unhook-alternative))
