@@ -5,7 +5,7 @@
 [![SurfTidy Focus on Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-SurfTidy%20Focus-4f46e5?style=flat-square)](https://chromewebstore.google.com/detail/pdllnlccfjmpcdjemhipdmeamocjhpmb)
 [![Privacy](https://img.shields.io/badge/Storage-100%25%20Local-059669?style=flat-square)](https://surftidy.hellosurftidy.workers.dev/privacy)
 
-**SurfTidy** is a suite of lightweight, 100% local-first Manifest V3 browser extensions built for calm, private browsing — **no accounts, no cloud tracking, no telemetry, no bloat**.
+**SurfTidy** is a suite of 6 lightweight, 100% local-first Manifest V3 browser extensions built for calm, private browsing — **no accounts, no cloud tracking, no telemetry, no bloat**.
 
 ---
 
@@ -24,10 +24,10 @@
 ---
 
 ### 2. SurfTidy Focus — Website Blocker, Focus Timer & Social Feed Cleaner
-> Block distracting websites and strip algorithmic feeds on YouTube, Reddit, X, LinkedIn, and Instagram without blocking search or messages.
+> Replace Unhook + StayFocusd + News Feed Eradicator with one private extension: block sites and hide feeds on YouTube, Reddit, X, LinkedIn, and Instagram without blocking search or DMs.
 
 - **Install Free on Chrome:** [Chrome Web Store → SurfTidy Focus](https://chromewebstore.google.com/detail/pdllnlccfjmpcdjemhipdmeamocjhpmb)
-- **Details & Guide:** [SurfTidy Focus](https://surftidy.hellosurftidy.workers.dev/focus) · [How to Hide YouTube Shorts & Feeds](https://surftidy.hellosurftidy.workers.dev/hide-youtube-shorts)
+- **Details & Guides:** [SurfTidy Focus](https://surftidy.hellosurftidy.workers.dev/focus) · [Compare vs Unhook & StayFocusd](https://surftidy.hellosurftidy.workers.dev/unhook-alternative) · [How to Hide YouTube Shorts & Feeds](https://surftidy.hellosurftidy.workers.dev/hide-youtube-shorts)
 - **Free forever:** Block up to 3 distracting websites with a calm pause screen + built-in focus timer (15, 25, 45, 60 min) with live toolbar countdown.
 - **Optional Pro:** Unlimited blocked sites, local CSS Feed Cleaners (YouTube Shorts/Home/Sidebar, Reddit Home, X For You, LinkedIn Feed, Instagram Reels/Explore), Strict Lock, and Mon–Fri work schedules.
 
@@ -39,15 +39,19 @@
 
 - **[Calm Deep Work & Pomodoro Focus Timer](https://surftidy.hellosurftidy.workers.dev/tools/focus-timer)** — Distraction-free countdown with live browser tab timer and gentle chime.
 - **[Browser Tab & URL List Cleaner](https://surftidy.hellosurftidy.workers.dev/tools/tab-cleaner)** — Paste OneTab exports or messy link lists to remove duplicates, strip `utm_*`/`fbclid`/`gclid`/`si` tracking parameters, group by domain, and export Markdown.
+- **[HTML Table & Spreadsheet Converter](https://surftidy.hellosurftidy.workers.dev/tools/table-to-csv)** — Convert HTML `<table>` markup, copied spreadsheet rows, TSV, or Markdown tables to clean CSV, TSV, Markdown, or JSON locally.
+- **[Google SERP & Meta Tag Preview Checker](https://surftidy.hellosurftidy.workers.dev/tools/meta-tag-preview)** — Check title & meta description pixel limits and copy clean HTML + OpenGraph tags.
 
 ---
 
-## Coming Next Across Chrome, Edge & Firefox
+## Full 6-Extension Suite (Chrome, Edge & Firefox)
 
-- **SurfTidy Clip** — 100% local `/shortcut` text expander & reusable snippets (zero cloud keylogging)
-- **SurfTidy Read** — 1-click calm reader mode, offline reading list, highlights, and Audio TTS
-- **SurfTidy Audit** — 1-click SEO, accessibility, performance & pre-launch Go-Live website auditor
-- **SurfTidy Table** — 1-click HTML table & div-grid exporter to CSV, TSV, Markdown, and local `.xlsx`
+- **SurfTidy Spaces** — Private Tab & Workspace Manager ([Compare vs Workona & OneTab](https://surftidy.hellosurftidy.workers.dev/workona-alternative))
+- **SurfTidy Focus** — Site Blocker, Focus Timer & Social Feed Cleaner ([Compare vs Unhook & StayFocusd](https://surftidy.hellosurftidy.workers.dev/unhook-alternative))
+- **SurfTidy Clip** — 100% local `/shortcut` text expander ([Private Text Blaze Alternative](https://surftidy.hellosurftidy.workers.dev/text-blaze-alternative))
+- **SurfTidy Read** — Calm Reader Mode, offline reading list, highlights & Audio TTS ([Offline Pocket Alternative](https://surftidy.hellosurftidy.workers.dev/pocket-alternative))
+- **SurfTidy Audit** — 1-click SEO, accessibility & Go-Live auditor ([12-Point Pre-Launch Checklist](https://surftidy.hellosurftidy.workers.dev/seo-audit-checklist))
+- **SurfTidy Table** — 1-click HTML table & div-grid exporter to CSV, Markdown & Excel `.xlsx` ([HTML Table Export Guide](https://surftidy.hellosurftidy.workers.dev/export-html-table-to-excel))
 
 ---
 
