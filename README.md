@@ -3,7 +3,7 @@
 [![Website](https://img.shields.io/badge/Website-SurfTidy-0d9488?style=flat-square)](https://surftidy.hellosurftidy.workers.dev/)
 [![SurfTidy Spaces on Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-SurfTidy%20Spaces-0d9488?style=flat-square)](https://chromewebstore.google.com/detail/mjllfgdbokdpmkcdmllnkanhfhcjjelm)
 [![SurfTidy Focus on Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-SurfTidy%20Focus-4f46e5?style=flat-square)](https://chromewebstore.google.com/detail/pdllnlccfjmpcdjemhipdmeamocjhpmb)
-[![Privacy](https://img.shields.io/badge/Storage-100%25%20Local-059669?style=flat-square)](https://surftidy.hellosurftidy.workers.dev/privacy.html)
+[![Privacy](https://img.shields.io/badge/Storage-100%25%20Local-059669?style=flat-square)](https://surftidy.hellosurftidy.workers.dev/privacy)
 
 **SurfTidy** is a suite of lightweight, 100% local-first Manifest V3 browser extensions built for calm, private browsing — **no accounts, no cloud tracking, no telemetry, no bloat**.
 
@@ -15,7 +15,7 @@
 > A local-first, zero-account alternative to Workona, Toby, and OneTab that works with native Chrome Tab Groups.
 
 - **Install Free on Chrome:** [Chrome Web Store → SurfTidy Spaces](https://chromewebstore.google.com/detail/mjllfgdbokdpmkcdmllnkanhfhcjjelm)
-- **Details & Comparison:** [SurfTidy Spaces](https://surftidy.hellosurftidy.workers.dev/spaces.html) · [Compare vs Workona, Toby & OneTab](https://surftidy.hellosurftidy.workers.dev/workona-alternative.html)
+- **Details & Comparison:** [SurfTidy Spaces](https://surftidy.hellosurftidy.workers.dev/spaces) · [Compare vs Workona, Toby & OneTab](https://surftidy.hellosurftidy.workers.dev/workona-alternative)
 - **Free forever:** Save up to 3 workspaces, reopen as named color-coded Chrome Tab Groups, jump to open workspaces, instant search (`Alt+Shift+S` / `⌘+Shift+S`), Light/Dark themes.
 - **Minimal permissions:** `tabs`, `tabGroups`, `storage` only — never reads webpage contents.
 
@@ -27,7 +27,7 @@
 > Block distracting websites and strip algorithmic feeds on YouTube, Reddit, X, LinkedIn, and Instagram without blocking search or messages.
 
 - **Install Free on Chrome:** [Chrome Web Store → SurfTidy Focus](https://chromewebstore.google.com/detail/pdllnlccfjmpcdjemhipdmeamocjhpmb)
-- **Details & Guide:** [SurfTidy Focus](https://surftidy.hellosurftidy.workers.dev/focus.html) · [How to Hide YouTube Shorts & Feeds](https://surftidy.hellosurftidy.workers.dev/hide-youtube-shorts.html)
+- **Details & Guide:** [SurfTidy Focus](https://surftidy.hellosurftidy.workers.dev/focus) · [How to Hide YouTube Shorts & Feeds](https://surftidy.hellosurftidy.workers.dev/hide-youtube-shorts)
 - **Free forever:** Block up to 3 distracting websites with a calm pause screen + built-in focus timer (15, 25, 45, 60 min) with live toolbar countdown.
 - **Optional Pro:** Unlimited blocked sites, local CSS Feed Cleaners (YouTube Shorts/Home/Sidebar, Reddit Home, X For You, LinkedIn Feed, Instagram Reels/Explore), Strict Lock, and Mon–Fri work schedules.
 
@@ -37,8 +37,8 @@
 
 ## Free Browser Utilities (No Install or Sign-Up Required)
 
-- **[Calm Deep Work & Pomodoro Focus Timer](https://surftidy.hellosurftidy.workers.dev/tools/focus-timer.html)** — Distraction-free countdown with live browser tab timer and gentle chime.
-- **[Browser Tab & URL List Cleaner](https://surftidy.hellosurftidy.workers.dev/tools/tab-cleaner.html)** — Paste OneTab exports or messy link lists to remove duplicates, strip `utm_*`/`fbclid`/`gclid`/`si` tracking parameters, group by domain, and export Markdown.
+- **[Calm Deep Work & Pomodoro Focus Timer](https://surftidy.hellosurftidy.workers.dev/tools/focus-timer)** — Distraction-free countdown with live browser tab timer and gentle chime.
+- **[Browser Tab & URL List Cleaner](https://surftidy.hellosurftidy.workers.dev/tools/tab-cleaner)** — Paste OneTab exports or messy link lists to remove duplicates, strip `utm_*`/`fbclid`/`gclid`/`si` tracking parameters, group by domain, and export Markdown.
 
 ---
 
@@ -53,7 +53,7 @@
 
 ## Privacy Guarantee
 
-Every SurfTidy extension stores your data strictly in your browser's local storage (`chrome.storage.local`). Zero browsing history, tabs, snippets, or page content ever leave your device. Read our full [Privacy Policy](https://surftidy.hellosurftidy.workers.dev/privacy.html).
+Every SurfTidy extension stores your data strictly in your browser's local storage (`chrome.storage.local`). Zero browsing history, tabs, snippets, or page content ever leave your device. Read our full [Privacy Policy](https://surftidy.hellosurftidy.workers.dev/privacy).
 
 ## Feedback, Feature Requests & Bug Reports
 
